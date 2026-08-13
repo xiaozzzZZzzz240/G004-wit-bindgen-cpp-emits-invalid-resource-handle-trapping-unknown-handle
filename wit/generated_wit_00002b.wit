@@ -1,0 +1,7 @@
+package mydefined:package3hl16smu1p;
+
+world world2b-dthcw81x {
+    import itf-sn3qxkhktg;
+    include wasi:cli/imports@0.2.0;
+    export wasi:cli/run@0.2.0;
+}

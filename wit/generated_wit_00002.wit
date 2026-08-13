@@ -1,0 +1,34 @@
+package mydefined:package3hl16smu1p;
+
+interface itf-sn3qxkhktg {
+    enum enma05g1x {
+        e0,
+        e1,
+        e2,
+        e3,
+        e4,
+    }
+
+    variant varnl7r84 {
+        c0(s32),
+        c1(list<own<res0>>),
+        c2(option<own<res0>>),
+    }
+
+    resource res0 {
+        constructor(name: string, p0: s32);
+        get-name: func() -> string;
+        m-pul5nwq: func(a0: result<option<varnl7r84>, string>, a1: tuple<tuple<own<res0>, string>, string>) -> result<varnl7r84, string>;
+        s-x9vw3rt: static func(a0: own<res0>, a1: own<res0>) -> varnl7r84;
+        s-bd9si5g: static func(a0: result<borrow<res0>, string>) -> string;
+    }
+
+    f-dez5edj: func(a0: string) -> string;
+    f-cph90o7: func(a0: varnl7r84, a1: list<option<varnl7r84>>) -> own<res0>;
+}
+
+world world2-sbtyzmep {
+    export itf-sn3qxkhktg;
+    include wasi:cli/imports@0.2.0;
+    export wasi:cli/run@0.2.0;
+}
